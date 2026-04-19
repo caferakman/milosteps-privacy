@@ -40,4 +40,4 @@
   ## Contact
 
   If you have questions about this privacy policy, please contact:
-  akmancafer07@gmail.com
+caferakman0755@gmail.com
